@@ -111,7 +111,13 @@ Antes de comenzar, instala o prepara:
 
 El proyecto local también puede ejecutarse desde otros sistemas operativos, adaptando los comandos de activación del entorno virtual.
 
----
+## usuario de prueba
+correo:cliente@gmail.com
+contraseña:12345678
+
+## admin de prueba
+correo:tu_correo@ejemplo.com
+contraseña:sebas12345
 
 ## Clonar el repositorio
 
